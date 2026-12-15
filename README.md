@@ -6,8 +6,6 @@ Backend Developer · Java / Spring Boot
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-38%20hrs%2034%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-18%20hrs%2027%20mins-blue?style=flat)
-
 📊 **This Week I Spent My Time On** 
 
 ```text
@@ -23,14 +21,8 @@ No Activity Tracked This Week
 No Activity Tracked This Week
 ```
 
-🤖 **AI Coding This Week** 
 
-```text
-No AI Coding Activity Tracked This Week
-```
-
-
- Last Updated on 14/12/2026 11:21:35 UTC
+ Last Updated on 15/12/2026 17:24:50 UTC
 <!--END_SECTION:waka-->
 
 <!-- --- -->
