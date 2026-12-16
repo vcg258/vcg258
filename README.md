@@ -4,7 +4,7 @@ Backend Developer · Java / Spring Boot
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-38%20hrs%2034%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-43%20hrs%2035%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -12,17 +12,24 @@ Backend Developer · Java / Spring Boot
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Java                     2 hrs 16 mins       ███████████░░░░░░░░░░░░░░   45.46 % 
+Markdown                 1 hr 23 mins        ███████░░░░░░░░░░░░░░░░░░   27.86 % 
+TypeScript               35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
+YAML                     26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
+Python                   13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Claude Code              3 hrs 14 mins       ████████████████░░░░░░░░░   64.61 % 
+IntelliJ IDEA            1 hr 38 mins        ████████░░░░░░░░░░░░░░░░░   32.70 % 
+WebStorm                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
+PyCharm                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  5 hrs 1 min         █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 15/12/2026 17:24:50 UTC
+ Last Updated on 16/12/2026 10:29:03 UTC
 <!--END_SECTION:waka-->
 
 <!-- --- -->
