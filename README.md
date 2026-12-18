@@ -12,24 +12,24 @@ Backend Developer · Java / Spring Boot
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Java                     2 hrs 16 mins       ██████████░░░░░░░░░░░░░░░   39.96 % 
-Markdown                 1 hr 48 mins        ████████░░░░░░░░░░░░░░░░░   31.71 % 
-YAML                     41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.12 % 
-TypeScript               35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.26 % 
-Python                   13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
+Java                     6 hrs 11 mins       █████████████████░░░░░░░░   67.21 % 
+Markdown                 1 hr 32 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.69 % 
+TypeScript               35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
+YAML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.85 % 
+Python                   14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 55 mins       █████████████████░░░░░░░░   68.89 % 
-IntelliJ IDEA            1 hr 38 mins        ███████░░░░░░░░░░░░░░░░░░   28.75 % 
-WebStorm                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 % 
-PyCharm                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
+IntelliJ IDEA            4 hrs 33 mins       ████████████░░░░░░░░░░░░░   49.60 % 
+Claude Code              4 hrs 30 mins       ████████████░░░░░░░░░░░░░   48.93 % 
+WebStorm                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
+PyCharm                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
 
 💻 Operating System: 
-Windows                  5 hrs 42 mins       █████████████████████████   100.00 % 
+Windows                  9 hrs 12 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 17/12/2026 03:46:20 UTC
+ Last Updated on 18/12/2026 02:59:38 UTC
 <!--END_SECTION:waka-->
 
 <!-- --- -->
