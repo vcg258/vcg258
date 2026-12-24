@@ -12,22 +12,22 @@ Backend Developer · Java / Spring Boot
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Java                     4 hrs 6 mins        ██████████████████████░░░   87.05 % 
-Other                    11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
-CSS                      8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
-Markdown                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.92 % 
-HTML                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
+Java                     3 hrs 54 mins       ███████████████████████░░   93.31 % 
+Markdown                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 % 
+HTML                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
+Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
+Python                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 
 🔥 Editors: 
-IntelliJ IDEA            2 hrs 55 mins       ███████████████░░░░░░░░░░   61.88 % 
-Claude Code              1 hr 48 mins        ██████████░░░░░░░░░░░░░░░   38.12 % 
+IntelliJ IDEA            2 hrs 55 mins       █████████████████░░░░░░░░   69.88 % 
+Claude Code              1 hr 15 mins        ████████░░░░░░░░░░░░░░░░░   30.12 % 
 
 💻 Operating System: 
-Windows                  4 hrs 43 mins       █████████████████████████   100.00 % 
+Windows                  4 hrs 10 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 23/12/2026 03:53:37 UTC
+ Last Updated on 24/12/2026 03:57:17 UTC
 <!--END_SECTION:waka-->
 
 <!-- --- -->
