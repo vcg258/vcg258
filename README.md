@@ -12,17 +12,20 @@ Backend Developer · Java / Spring Boot
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+TypeScript               14 mins             ███████████░░░░░░░░░░░░░░   43.51 % 
+Java                     8 mins              ██████░░░░░░░░░░░░░░░░░░░   24.85 % 
+SQL                      5 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.12 % 
+Markdown                 4 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.52 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Claude Code              33 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  33 mins             █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 31/12/2026 04:08:37 UTC
+ Last Updated on 01/01/2027 04:26:20 UTC
 <!--END_SECTION:waka-->
 
 <!-- --- -->
